@@ -1,10 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
-Carbonmade
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -16,11 +16,10 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
 LinkedIn
 Linktree
 LushStories
-Minecraft
+Memrise
 ObservableHQ
 Odysee
 PCGamer
@@ -33,9 +32,9 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
+Venmo
 Vero
 Wikipedia
 YandexMusic
@@ -49,4 +48,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
