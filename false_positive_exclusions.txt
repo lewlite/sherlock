@@ -4,7 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
 Championat
 Chatujme.cz
 Codolio
@@ -22,6 +21,8 @@ LushStories
 Memrise
 Minecraft
 ObservableHQ
+Odysee
+Outgress
 PCGamer
 Rarible
 Realmeye
@@ -32,6 +33,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
