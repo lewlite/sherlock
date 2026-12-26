@@ -1,8 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -11,6 +13,7 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerRank
 Hashnode
 Hubski
 Instapaper
@@ -22,6 +25,7 @@ Memrise
 ObservableHQ
 Odysee
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -45,4 +49,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
