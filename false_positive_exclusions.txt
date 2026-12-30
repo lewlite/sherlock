@@ -3,16 +3,17 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Championat
+BabyRu
 Chatujme.cz
 Codecademy
 Codolio
 Cracked Forum
-DeviantArt
+DMOJ
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 Hashnode
+Houzz
 Hubski
 Instapaper
 Kongregate
@@ -20,9 +21,9 @@ LinkedIn
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -33,18 +34,16 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
 fixya
 hunting
-igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
