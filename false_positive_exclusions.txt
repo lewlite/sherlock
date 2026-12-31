@@ -1,9 +1,9 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Chatujme.cz
 Codecademy
 Codolio
@@ -25,6 +25,7 @@ ObservableHQ
 Odysee
 OurDJTalk
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -34,10 +35,10 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -47,3 +48,4 @@ interpals
 mercadolivre
 opennet
 social.tchncs.de
+xHamster
